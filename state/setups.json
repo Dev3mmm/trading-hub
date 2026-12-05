@@ -1,0 +1,46 @@
+[
+ {
+  "symbol": "GOOGLB",
+  "tf": "4h",
+  "side": "short",
+  "score": 74,
+  "rr": 1.84,
+  "status": "waiting for retrace",
+  "entry": 284.46000000000004,
+  "sl": 295.48499999999996,
+  "tp1": 264.18,
+  "tp2": 262.92,
+  "chart": "GOOGLB_4h_short.png",
+  "why": "Swept buy-side liquidity at 292.65 and closed back below it, then broke structure at 284.07. Entry at the FVG (284.00-284.92). 1D bias: bear. In premium.",
+  "price": 281.7,
+  "sd": 0.038757646066230465,
+  "lev": 15,
+  "notional": 2580.136054421788,
+  "margin": 172.00907029478586,
+  "fee_r": 0.025801360544217878,
+  "ts": 1796472000000,
+  "ann": {
+   "lvl": 292.65,
+   "sweep_ts": 1796385600000,
+   "ref_ts": 1796356800000,
+   "refp": 284.07,
+   "mss_ts": 1796414400000,
+   "zone_ts": 1796400000000,
+   "kind": "FVG"
+  },
+  "std": false,
+  "touches": 2,
+  "htf_d": true,
+  "zone": [
+   284.0,
+   284.92
+  ],
+  "daily": {
+   "close": 282.51,
+   "ema50": 296.4216521213125,
+   "ema50_prev": 301.23209542802135
+  },
+  "bias": "bear",
+  "kind": "FVG"
+ }
+]
