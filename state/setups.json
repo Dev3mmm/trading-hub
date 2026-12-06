@@ -1,0 +1,178 @@
+[
+ {
+  "symbol": "ARB",
+  "tf": "4h",
+  "side": "short",
+  "score": 88,
+  "rr": 1.62,
+  "status": "IN ZONE now",
+  "entry": 0.11175,
+  "sl": 0.12563857142857143,
+  "tp1": 0.0892,
+  "tp2": 0.0892,
+  "chart": "ARB_4h_short.png",
+  "why": "Swept buy-side liquidity at 0.123 and closed back below it, then broke structure at 0.1081. Entry at the FVG (0.1042-0.1193). 1D bias: bear. In premium.",
+  "price": 0.1143,
+  "sd": 0.12428251837647812,
+  "lev": 5,
+  "notional": 804.6183912775148,
+  "margin": 160.92367825550295,
+  "fee_r": 0.008046183912775149,
+  "ts": 1796572800000,
+  "ann": {
+   "lvl": 0.123,
+   "sweep_ts": 1796385600000,
+   "ref_ts": 1796299200000,
+   "refp": 0.1081,
+   "mss_ts": 1796414400000,
+   "zone_ts": 1796400000000,
+   "kind": "FVG"
+  },
+  "std": false,
+  "touches": 6,
+  "htf_d": true,
+  "zone": [
+   0.1042,
+   0.1193
+  ],
+  "daily": {
+   "close": 0.1014,
+   "ema50": 0.13730120608389465,
+   "ema50_prev": 0.14829237491146374
+  },
+  "bias": "bear",
+  "kind": "FVG"
+ },
+ {
+  "symbol": "FIL",
+  "tf": "1h",
+  "side": "long",
+  "score": 64,
+  "rr": 5.51,
+  "status": "waiting for retrace",
+  "entry": 0.4048,
+  "sl": 0.3886317857142857,
+  "tp1": 0.4939,
+  "tp2": 0.5093,
+  "chart": "FIL_1h_long.png",
+  "why": "Swept sell-side liquidity at 0.391 and closed back above it, then broke structure at 0.4028. Entry at the FVG (0.4044-0.4052). 1D bias: bear. In discount.",
+  "price": 0.4147,
+  "sd": 0.039941240824393036,
+  "lev": 15,
+  "notional": 2503.6778511629936,
+  "margin": 166.91185674419958,
+  "fee_r": 0.02503677851162994,
+  "ts": 1796576400000,
+  "ann": {
+   "lvl": 0.391,
+   "sweep_ts": 1796536800000,
+   "ref_ts": 1796526000000,
+   "refp": 0.4028,
+   "mss_ts": 1796558400000,
+   "zone_ts": 1796554800000,
+   "kind": "FVG"
+  },
+  "std": false,
+  "touches": 1,
+  "htf_d": false,
+  "zone": [
+   0.4044,
+   0.4052
+  ],
+  "daily": {
+   "close": 0.3961,
+   "ema50": 0.676945762736642,
+   "ema50_prev": 0.7600782567870974
+  },
+  "bias": "bear",
+  "kind": "FVG"
+ },
+ {
+  "symbol": "CKB",
+  "tf": "1h",
+  "side": "short",
+  "score": 57,
+  "rr": 1.7,
+  "status": "waiting for retrace",
+  "entry": 0.001675,
+  "sl": 0.0021532071428571426,
+  "tp1": 0.000864,
+  "tp2": 0.000832,
+  "chart": "CKB_1h_short.png",
+  "why": "Swept buy-side liquidity at 0.002058 and closed back below it, then broke structure at 0.001625. Entry at the FVG (0.001644-0.001706). 1D bias: range. In premium.",
+  "price": 0.001541,
+  "sd": 0.28549680170575675,
+  "lev": 2,
+  "notional": 350.26662086065534,
+  "margin": 175.13331043032767,
+  "fee_r": 0.0035026662086065537,
+  "ts": 1796576400000,
+  "ann": {
+   "lvl": 0.002058,
+   "sweep_ts": 1796526000000,
+   "ref_ts": 1796515200000,
+   "refp": 0.001625,
+   "mss_ts": 1796529600000,
+   "zone_ts": 1796526000000,
+   "kind": "FVG"
+  },
+  "std": false,
+  "touches": 1,
+  "htf_d": false,
+  "zone": [
+   0.001644,
+   0.001706
+  ],
+  "daily": {
+   "close": 0.001803,
+   "ema50": 0.0010250080744726722,
+   "ema50_prev": 0.001051571030471538
+  },
+  "bias": "range",
+  "kind": "FVG"
+ },
+ {
+  "symbol": "SOXLB",
+  "tf": "1h",
+  "side": "long",
+  "score": 55,
+  "rr": 1.59,
+  "status": "waiting for retrace",
+  "entry": 38.254999999999995,
+  "sl": 36.964392857142855,
+  "tp1": 40.31,
+  "tp2": 49.85,
+  "chart": "SOXLB_1h_long.png",
+  "why": "Swept sell-side liquidity at 37.2000 and closed back above it, then broke structure at 38.2400. Entry at the FVG (38.0100-38.5000). 1D bias: bear. In discount.",
+  "price": 38.72,
+  "sd": 0.03373695315271575,
+  "lev": 17,
+  "notional": 2964.108808146779,
+  "margin": 174.3593416556929,
+  "fee_r": 0.02964108808146779,
+  "ts": 1796576400000,
+  "ann": {
+   "lvl": 37.2,
+   "sweep_ts": 1796551200000,
+   "ref_ts": 1796508000000,
+   "refp": 38.24,
+   "mss_ts": 1796565600000,
+   "zone_ts": 1796562000000,
+   "kind": "FVG"
+  },
+  "std": false,
+  "touches": 4,
+  "htf_d": true,
+  "zone": [
+   38.01,
+   38.5
+  ],
+  "daily": {
+   "close": 37.75,
+   "ema50": 61.5256709034601,
+   "ema50_prev": 70.97968547166093
+  },
+  "bias": "bear",
+  "kind": "FVG"
+ }
+]
