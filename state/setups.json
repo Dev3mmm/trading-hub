@@ -1,0 +1,222 @@
+[
+ {
+  "symbol": "MSTRB",
+  "tf": "1h",
+  "side": "short",
+  "score": 84,
+  "rr": 2.39,
+  "status": "IN ZONE now",
+  "entry": 65.69,
+  "sl": 66.98135714285714,
+  "tp1": 62.6,
+  "tp2": 58.51,
+  "chart": "MSTRB_1h_short.png",
+  "why": "Swept buy-side liquidity at 66.8000 and closed back below it, then broke structure at 65.1400. Entry at the FVG (65.4400-65.9400). 1D bias: bear. In premium.",
+  "price": 65.69,
+  "sd": 0.019658351999651963,
+  "lev": 20,
+  "notional": 5086.896399137142,
+  "margin": 254.3448199568571,
+  "fee_r": 0.05086896399137142,
+  "ts": 1798300800000,
+  "ann": {
+   "lvl": 66.8,
+   "sweep_ts": 1798250400000,
+   "ref_ts": 1798210800000,
+   "refp": 65.14,
+   "mss_ts": 1798275600000,
+   "zone_ts": 1798250400000,
+   "kind": "FVG"
+  },
+  "std": false,
+  "touches": 1,
+  "htf_d": false,
+  "zone": [
+   65.44,
+   65.94
+  ],
+  "daily": {
+   "close": 66.43,
+   "ema50": 80.65526730193676,
+   "ema50_prev": 88.75585615314317
+  },
+  "bias": "bear",
+  "kind": "FVG"
+ },
+ {
+  "symbol": "MAGIC",
+  "tf": "4h",
+  "side": "long",
+  "score": 73,
+  "rr": 1.84,
+  "status": "waiting for retrace",
+  "entry": 0.07645,
+  "sl": 0.07120357142857142,
+  "tp1": 0.0861,
+  "tp2": 0.0872,
+  "chart": "MAGIC_4h_long.png",
+  "why": "Swept sell-side liquidity at 0.0717 and closed back above it, then broke structure at 0.0762. Entry at the FVG (0.0762-0.0767). 1D bias: bull. In discount.",
+  "price": 0.0795,
+  "sd": 0.06862561898533136,
+  "lev": 9,
+  "notional": 1457.1817562967976,
+  "margin": 161.90908403297752,
+  "fee_r": 0.014571817562967975,
+  "ts": 1798300800000,
+  "ann": {
+   "lvl": 0.0717,
+   "sweep_ts": 1798142400000,
+   "ref_ts": 1798128000000,
+   "refp": 0.0762,
+   "mss_ts": 1798185600000,
+   "zone_ts": 1798171200000,
+   "kind": "FVG"
+  },
+  "std": true,
+  "touches": 8,
+  "htf_d": true,
+  "zone": [
+   0.0762,
+   0.0767
+  ],
+  "daily": {
+   "close": 0.0796,
+   "ema50": 0.0735380586038079,
+   "ema50_prev": 0.07225464972194276
+  },
+  "bias": "bull",
+  "kind": "FVG"
+ },
+ {
+  "symbol": "SUPER",
+  "tf": "1h",
+  "side": "long",
+  "score": 60,
+  "rr": 7.77,
+  "status": "waiting for retrace",
+  "entry": 0.1003,
+  "sl": 0.096875,
+  "tp1": 0.1269,
+  "tp2": 0.1269,
+  "chart": "SUPER_1h_long.png",
+  "why": "Swept sell-side liquidity at 0.0978 and closed back above it, then broke structure at 0.0999. Entry at the FVG (0.1002-0.1004). 1D bias: bear. In discount.",
+  "price": 0.1023,
+  "sd": 0.03414755732801593,
+  "lev": 17,
+  "notional": 2928.4671532846737,
+  "margin": 172.26277372262786,
+  "fee_r": 0.029284671532846737,
+  "ts": 1798300800000,
+  "ann": {
+   "lvl": 0.0978,
+   "sweep_ts": 1798279200000,
+   "ref_ts": 1798268400000,
+   "refp": 0.0999,
+   "mss_ts": 1798290000000,
+   "zone_ts": 1798286400000,
+   "kind": "FVG"
+  },
+  "std": false,
+  "touches": 1,
+  "htf_d": true,
+  "zone": [
+   0.1002,
+   0.1004
+  ],
+  "daily": {
+   "close": 0.1037,
+   "ema50": 0.11324579933291115,
+   "ema50_prev": 0.12239761907241711
+  },
+  "bias": "bear",
+  "kind": "FVG"
+ },
+ {
+  "symbol": "DOT",
+  "tf": "4h",
+  "side": "short",
+  "score": 60,
+  "rr": 2.07,
+  "status": "waiting for retrace",
+  "entry": 0.546,
+  "sl": 0.5860785714285713,
+  "tp1": 0.463,
+  "tp2": 0.463,
+  "chart": "DOT_4h_short.png",
+  "why": "Swept buy-side liquidity at 0.579 and closed back below it, then broke structure at 0.546. Entry at the FVG (0.543-0.549). 1D bias: bear. Not in ideal half of range.",
+  "price": 0.542,
+  "sd": 0.0734039769754053,
+  "lev": 8,
+  "notional": 1362.3240064159734,
+  "margin": 170.29050080199667,
+  "fee_r": 0.013623240064159733,
+  "ts": 1798300800000,
+  "ann": {
+   "lvl": 0.579,
+   "sweep_ts": 1798185600000,
+   "ref_ts": 1798142400000,
+   "refp": 0.546,
+   "mss_ts": 1798257600000,
+   "zone_ts": 1798243200000,
+   "kind": "FVG"
+  },
+  "std": false,
+  "touches": 5,
+  "htf_d": false,
+  "zone": [
+   0.543,
+   0.549
+  ],
+  "daily": {
+   "close": 0.561,
+   "ema50": 0.6622720668887783,
+   "ema50_prev": 0.7028570205564779
+  },
+  "bias": "bear",
+  "kind": "FVG"
+ },
+ {
+  "symbol": "BEAMX",
+  "tf": "4h",
+  "side": "short",
+  "score": 54,
+  "rr": 1.66,
+  "status": "IN ZONE now",
+  "entry": 0.003353,
+  "sl": 0.003621246428571428,
+  "tp1": 0.002907,
+  "tp2": 0.002907,
+  "chart": "BEAMX_4h_short.png",
+  "why": "Swept buy-side liquidity at 0.003532 and closed back below it, then broke structure at 0.003356. Entry at the FVG (0.003324-0.003382). 1D bias: range. Not in ideal half of range.",
+  "price": 0.003325,
+  "sd": 0.08000191725959681,
+  "lev": 7,
+  "notional": 1249.9700435367288,
+  "margin": 178.56714907667555,
+  "fee_r": 0.012499700435367288,
+  "ts": 1798300800000,
+  "ann": {
+   "lvl": 0.003532,
+   "sweep_ts": 1798099200000,
+   "ref_ts": 1798070400000,
+   "refp": 0.003356,
+   "mss_ts": 1798200000000,
+   "zone_ts": 1798185600000,
+   "kind": "FVG"
+  },
+  "std": false,
+  "touches": 4,
+  "htf_d": true,
+  "zone": [
+   0.003324,
+   0.003382
+  ],
+  "daily": {
+   "close": 0.003308,
+   "ema50": 0.003445940447542771,
+   "ema50_prev": 0.0034370689538780986
+  },
+  "bias": "range",
+  "kind": "FVG"
+ }
+]
