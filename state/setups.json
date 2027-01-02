@@ -1,0 +1,222 @@
+[
+ {
+  "symbol": "MSTRB",
+  "tf": "4h",
+  "side": "short",
+  "score": 79,
+  "rr": 1.52,
+  "status": "waiting for retrace",
+  "entry": 62.825,
+  "sl": 68.01442857142857,
+  "tp1": 54.92,
+  "tp2": 54.92,
+  "chart": "MSTRB_4h_short.png",
+  "why": "Swept buy-side liquidity at 67.8000 and closed back below it, then broke structure at 61.8100. Entry at the FVG (61.5400-64.1100). 1D bias: bear. In premium.",
+  "price": 60.78,
+  "sd": 0.08260133022568347,
+  "lev": 7,
+  "notional": 1210.6342564554332,
+  "margin": 172.94775092220473,
+  "fee_r": 0.012106342564554331,
+  "ts": 1798891200000,
+  "ann": {
+   "lvl": 67.8,
+   "sweep_ts": 1798689600000,
+   "ref_ts": 1798646400000,
+   "refp": 61.81,
+   "mss_ts": 1798833600000,
+   "zone_ts": 1798819200000,
+   "kind": "FVG"
+  },
+  "std": false,
+  "touches": 2,
+  "htf_d": true,
+  "zone": [
+   61.54,
+   64.11
+  ],
+  "daily": {
+   "close": 61.55,
+   "ema50": 76.60357469747163,
+   "ema50_prev": 81.86914729281553
+  },
+  "bias": "bear",
+  "kind": "FVG"
+ },
+ {
+  "symbol": "NEAR",
+  "tf": "4h",
+  "side": "short",
+  "score": 75,
+  "rr": 1.51,
+  "status": "waiting for retrace",
+  "entry": 2.4995000000000003,
+  "sl": 2.759428571428572,
+  "tp1": 2.108,
+  "tp2": 2.031,
+  "chart": "NEAR_4h_short.png",
+  "why": "Swept buy-side liquidity at 2.7010 and closed back below it, then broke structure at 2.4670. Entry at the FVG (2.4780-2.5210). 1D bias: bear. In premium.",
+  "price": 2.473,
+  "sd": 0.10399222701683196,
+  "lev": 6,
+  "notional": 961.6103325089308,
+  "margin": 160.26838875148846,
+  "fee_r": 0.009616103325089309,
+  "ts": 1798891200000,
+  "ann": {
+   "lvl": 2.701,
+   "sweep_ts": 1798790400000,
+   "ref_ts": 1798761600000,
+   "refp": 2.467,
+   "mss_ts": 1798862400000,
+   "zone_ts": 1798848000000,
+   "kind": "FVG"
+  },
+  "std": false,
+  "touches": 4,
+  "htf_d": true,
+  "zone": [
+   2.478,
+   2.521
+  ],
+  "daily": {
+   "close": 2.589,
+   "ema50": 2.7658040015903476,
+   "ema50_prev": 2.94358221120142
+  },
+  "bias": "bear",
+  "kind": "FVG"
+ },
+ {
+  "symbol": "TRX",
+  "tf": "4h",
+  "side": "short",
+  "score": 74,
+  "rr": 1.5,
+  "status": "waiting for retrace",
+  "entry": 0.2845,
+  "sl": 0.28895714285714286,
+  "tp1": 0.2778,
+  "tp2": 0.2768,
+  "chart": "TRX_4h_short.png",
+  "why": "Swept buy-side liquidity at 0.2877 and closed back below it, then broke structure at 0.2859. Entry at the FVG (0.284-0.285). 1D bias: bear. In premium.",
+  "price": 0.2832,
+  "sd": 0.015666582977655122,
+  "lev": 20,
+  "notional": 6383.012820512785,
+  "margin": 319.15064102563923,
+  "fee_r": 0.06383012820512785,
+  "ts": 1798891200000,
+  "ann": {
+   "lvl": 0.2877,
+   "sweep_ts": 1798790400000,
+   "ref_ts": 1798704000000,
+   "refp": 0.2859,
+   "mss_ts": 1798833600000,
+   "zone_ts": 1798833600000,
+   "kind": "FVG"
+  },
+  "std": false,
+  "touches": 6,
+  "htf_d": true,
+  "zone": [
+   0.284,
+   0.285
+  ],
+  "daily": {
+   "close": 0.2852,
+   "ema50": 0.2903045171547415,
+   "ema50_prev": 0.29214647426041723
+  },
+  "bias": "bear",
+  "kind": "FVG"
+ },
+ {
+  "symbol": "ENJ",
+  "tf": "1h",
+  "side": "long",
+  "score": 74,
+  "rr": 2.51,
+  "status": "IN ZONE now",
+  "entry": 0.019515,
+  "sl": 0.016978285714285713,
+  "tp1": 0.02588,
+  "tp2": 0.0274,
+  "chart": "ENJ_1h_long.png",
+  "why": "Swept sell-side liquidity at 0.01761 and closed back above it, then broke structure at 0.01901. Entry at the FVG (0.01947-0.01956). 1D bias: range. In discount.",
+  "price": 0.01949,
+  "sd": 0.129987921379159,
+  "lev": 5,
+  "notional": 769.3022470011821,
+  "margin": 153.8604494002364,
+  "fee_r": 0.007693022470011821,
+  "ts": 1798898400000,
+  "ann": {
+   "lvl": 0.01761,
+   "sweep_ts": 1798848000000,
+   "ref_ts": 1798833600000,
+   "refp": 0.01901,
+   "mss_ts": 1798880400000,
+   "zone_ts": 1798876800000,
+   "kind": "FVG"
+  },
+  "std": false,
+  "touches": 2,
+  "htf_d": true,
+  "zone": [
+   0.01947,
+   0.01956
+  ],
+  "daily": {
+   "close": 0.01823,
+   "ema50": 0.017842057757110272,
+   "ema50_prev": 0.018310575124278125
+  },
+  "bias": "range",
+  "kind": "FVG"
+ },
+ {
+  "symbol": "MITO",
+  "tf": "4h",
+  "side": "long",
+  "score": 59,
+  "rr": 1.71,
+  "status": "IN ZONE now",
+  "entry": 0.003105,
+  "sl": 0.0028745,
+  "tp1": 0.0035,
+  "tp2": 0.00365,
+  "chart": "MITO_4h_long.png",
+  "why": "Swept sell-side liquidity at 0.00313 and closed back above it, then broke structure at 0.00323. Entry at the OB (0.00303-0.00318). 1D bias: bear. In discount.",
+  "price": 0.00315,
+  "sd": 0.07423510466988735,
+  "lev": 8,
+  "notional": 1347.0715835140984,
+  "margin": 168.3839479392623,
+  "fee_r": 0.013470715835140985,
+  "ts": 1798891200000,
+  "ann": {
+   "lvl": 0.00313,
+   "sweep_ts": 1798689600000,
+   "ref_ts": 1798675200000,
+   "refp": 0.00323,
+   "mss_ts": 1798833600000,
+   "zone_ts": 1798819200000,
+   "kind": "OB"
+  },
+  "std": false,
+  "touches": 10,
+  "htf_d": true,
+  "zone": [
+   0.00303,
+   0.00318
+  ],
+  "daily": {
+   "close": 0.00324,
+   "ema50": 0.004602518489220954,
+   "ema50_prev": 0.005205517662966618
+  },
+  "bias": "bear",
+  "kind": "OB"
+ }
+]

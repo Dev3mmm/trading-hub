@@ -1,0 +1,48 @@
+{
+ "restore": {
+  "ok": true,
+  "secs": 0.8,
+  "info": null
+ },
+ "scalp_book": {
+  "ok": true,
+  "secs": 0.6,
+  "info": "updated"
+ },
+ "tracker_refresh": {
+  "ok": true,
+  "secs": 23.3,
+  "info": "updated"
+ },
+ "build_static": {
+  "ok": true,
+  "secs": 0.7,
+  "info": {
+   "live": "ok",
+   "plan": "ok",
+   "flip": "ok",
+   "scalp": "ok",
+   "bots": "ok",
+   "trend": "ok",
+   "fib": "ok",
+   "feed": "ok"
+  }
+ },
+ "forex": {
+  "ok": true,
+  "secs": 5.3,
+  "info": {
+   "calendar": "ok (13 events)",
+   "bars": "8/8 pairs",
+   "state": "ok"
+  }
+ },
+ "assemble": {
+  "ok": true,
+  "secs": 0.7,
+  "info": "11 pages"
+ },
+ "_total_secs": 31.9,
+ "_ts": 1798901086881,
+ "_fast_ts": 1798901434304
+}
